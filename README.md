@@ -1,39 +1,131 @@
-<img width="1400" height="350" alt="20231224_232931_0000" src="https://github.com/user-attachments/assets/c008b9e0-af3f-4d3e-9fb5-8ef0300c4a9c" />
+<img width="1400" height="350" alt="banner" src="https://github.com/user-attachments/assets/c008b9e0-af3f-4d3e-9fb5-8ef0300c4a9c" />
 
-<h1 align="center">Hi 👋, I'm Mastan Shaik</h1>
-<h3 align="center">A Passionate Software Engineer From India</h3>
-<img align="right" alt="coding"width="400"src="https://raw.githubusercontent.com/Adam-pw/Adam-pw/main/animation_500_kxa883sd.gif">
+<h1 align="center">Hi, I'm Shaik Mastan Vali</h1>
+<h3 align="center">
+<h3 align="center">
+Software Engineer | Java & Full-Stack Development | GSSoC’24 Contributor | GFG Student Chapter Lead
+</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mastan45&label=Profile%20views&color=0e75b6&style=flat" alt="mastan45" /> </p>
+</h3>
 
-<p align="left"> <a href="https://twitter.com/@mastanofficial1" target="blank"><img src="https://img.shields.io/twitter/follow/@mastanofficial1?logo=twitter&style=for-the-badge" alt="@mastanofficial1" /></a> </p>
+<img align="right" alt="coding" width="350"
+src="https://raw.githubusercontent.com/Adam-pw/Adam-pw/main/animation_500_kxa883sd.gif">
 
-- 🌱 I’m currently learning **Java + DSA, C++ and Kotlin**
-
-- 💬 Ask me about **Android development**
-
-- 📫 How to reach me **shaikmastanvali7670@gmail.com**
-
-- ⚡ Fun fact **I am funny fellow**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/@mastanofficial1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@mastanofficial1" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/shaik mastan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shaik mastan" height="30" width="40" /></a>
-<a href="https://fb.com/shaik mastan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="shaik mastan" height="30" width="40" /></a>
-<a href="https://instagram.com/the_name_is_shaik_mastan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="the_name_is_shaik_mastan" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/mastan shaik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="mastan shaik" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/shaikmastan45" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="shaikmastan45" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/mastan shaik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="mastan shaik" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/shaikmastanvali7670" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="shaikmastanvali7670" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/mastan shaik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="mastan shaik" height="30" width="40" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mastan45&label=Profile%20Views&color=0e75b6&style=flat" alt="mastan45" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mastan45&show_icons=true&locale=en&layout=compact" alt="mastan45" /></p>
+## 👨‍💻 Professional Summary
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mastan45&show_icons=true&locale=en" alt="mastan45" /></p>
+Software Engineer in training with a strong foundation in **Java, web technologies, and core software engineering principles**.  
+Experienced in building **maintainable, scalable applications**, working with **RESTful APIs**, and collaborating through **Git-based workflows**.  
+Actively developing skills in **DevOps fundamentals, CI/CD concepts, and developer tooling**, with a strong focus on clean code and documentation.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mastan45&" alt="mastan45" /></p>
+---
+
+## 🎯 Current Focus
+
+- Strengthening expertise in **Java, Data Structures & Algorithms**
+- Building full-stack applications using **JavaScript, React, and modern web frameworks**
+- Applying **software engineering best practices** (OOP, SDLC, DBMS)
+- Exploring **DevOps fundamentals**, CI/CD pipelines, and automation concepts
+- Continuously improving code quality, readability, and system design skills
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
+</p>
+
+### Frameworks & Libraries
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="40"/>
+</p>
+
+### Databases & ORM
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" width="40"/>
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="40"/>
+</p>
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 Mastry AI
+AI-powered career assistant for resume analysis and interview preparation  
+**Tech Stack:** Next.js, Prisma, Neon DB, Tailwind CSS  
+- Designed and implemented RESTful APIs for job description parsing and skill-gap analysis  
+- Improved user engagement by **40%** through responsive UI and real-time feedback  
+
+---
+
+### 🔹 AutoMedix
+Hospital Management System built using Core Java  
+**Tech Stack:** Java  
+- Applied object-oriented design and modular architecture  
+- Implemented authentication, exception handling, and file-based persistence  
+- Improved execution efficiency by **25%**
+
+---
+
+## 🤝 Community & Leadership
+
+- Core Team Member & Social Media Head — **GeeksforGeeks Student Chapter**
+- Organized and supported **10+ technical events and hackathons**
+- Increased community engagement by **40%** through data-driven strategies
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=mastan45&show_icons=true&theme=github_dark&hide_border=true"
+    alt="GitHub Stats"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mastan45&layout=compact&theme=github_dark&hide_border=true"
+    alt="Top Languages"
+    height="165"
+  />
+</p>
+
+
+## 📫 Connect With Me
+
+<p>
+  <a href="https://linkedin.com/in/shaik-mastan-vali" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40"/>
+  </a>
+  <a href="https://www.leetcode.com/shaikmastanvali7670" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="40"/>
+  </a>
+  <a href="https://www.codechef.com/users/shaikmastan45" target="_blank">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" width="40"/>
+  </a>
+</p>
+
+📧 **Email:** shaikmastanvali0823@gmail.com
