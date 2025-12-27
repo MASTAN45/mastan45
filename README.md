@@ -1,4 +1,5 @@
-![logo](20231224_232931_0000.png) 
+<img width="1400" height="350" alt="20231224_232931_0000" src="https://github.com/user-attachments/assets/c008b9e0-af3f-4d3e-9fb5-8ef0300c4a9c" />
+
 <h1 align="center">Hi 👋, I'm Mastan Shaik</h1>
 <h3 align="center">A Passionate Software Engineer From India</h3>
 <img align="right" alt="coding"width="400"src="https://raw.githubusercontent.com/Adam-pw/Adam-pw/main/animation_500_kxa883sd.gif">
