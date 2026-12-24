@@ -289,8 +289,8 @@ My projects, experience and achievements in one place.
 
 <a href="https://www.linkedin.com/in/mastanshaik1/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://mastanshaik-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-e76f00?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.leetcode.com/shaikmastanvali7670"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="https://www.codechef.com/users/shaikmastan45"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
+<a href="https://leetcode.com/u/SHAIK_MASTAN/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<!-- <a href="https://www.codechef.com/users/shaikmastan45"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a> -->
 <a href="mailto:shaikmastanvali0823@gmail.com"><img src="https://img.shields.io/badge/Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
